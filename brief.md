@@ -1,61 +1,61 @@
-2026-12-12T00:13:37Z
-gameweek: 15
-deadline: 2026-12-12T13:30:00Z
-hours_to_deadline: 13.3
+2026-12-18T13:40:14Z
+gameweek: 16
+deadline: 2026-12-19T11:00:00Z
+hours_to_deadline: 21.3
 chips_remaining: freehit, bboost, 3xc
-gameweeks_to_expiry: 4
+gameweeks_to_expiry: 3
 is_blank: false
 is_double: false
 
-# FPL brief — GW15 — Full Metal Jacquet
+# FPL brief — GW16 — Full Metal Jacquet
 
 ## Entry
 | Overall pts | Overall rank | Last GW pts | Bank £m | Squad value £m |
 |---|---|---|---|---|
-| 745 | 4442019 | 34 | 0.1 | 102.5 |
+| 803 | 4481579 | 58 | 0.1 | 102.0 |
 
-## Squad (picks as of GW14; FDR 1 easy … 5 hard)
-| # | Player | Pos | Team | £m | Status | ep_next | GW15 | GW16 | GW17 | GW18 | GW19 |
+## Squad (picks as of GW15; FDR 1 easy … 5 hard)
+| # | Player | Pos | Team | £m | Status | ep_next | GW16 | GW17 | GW18 | GW19 | GW20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Rushworth | GKP | COV | 4.5 | OK | 3.2 | AVL(H)3 | BOU(A)4 | CHE(H)4 | BRE(H)3 | LIV(A)4 |
-| 2 | De Cuyper | DEF | BHA | 5.7 | OK | 3.5 | EVE(H)3 | IPS(H)2 | FUL(A)3 | TOT(A)3 | MUN(H)3 |
-| 3 | Calafiori | DEF | ARS | 5.6 | OK | 0.8 | BOU(H)3 | MUN(H)3 | CRY(A)2 | FUL(A)3 | IPS(H)2 |
-| 4 | Van Hecke | DEF | TOT | 5.3 | OK | 3.8 | HUL(A)2 | LIV(A)4 | BOU(H)3 | BHA(H)4 | MCI(A)5 |
-| 5 | Groß | MID | BHA | 6.3 | OK | 3.0 | EVE(H)3 | IPS(H)2 | FUL(A)3 | TOT(A)3 | MUN(H)3 |
-| 6 | Tavernier (V) | MID | BOU | 7.0 | OK | 5.2 | ARS(A)5 | COV(H)2 | TOT(A)3 | CRY(A)2 | AVL(H)3 |
-| 7 | Wirtz | MID | LIV | 8.0 | OK | 8.2 | LEE(H)3 | TOT(H)3 | HUL(A)2 | AVL(A)3 | COV(H)2 |
-| 8 | Rogers | MID | CHE | 8.0 | OK | 3.0 | MCI(A)5 | AVL(H)3 | COV(A)2 | IPS(A)2 | NEW(H)3 |
-| 9 | Isak (C) | FWD | LIV | 9.4 | OK | 2.8 | LEE(H)3 | TOT(H)3 | HUL(A)2 | AVL(A)3 | COV(H)2 |
-| 10 | N.Jackson | FWD | AVL | 7.1 | OK | 1.8 | COV(A)2 | CHE(A)4 | LEE(H)3 | LIV(H)4 | BOU(A)4 |
-| 11 | Haaland | FWD | MCI | 15.8 | OK | 6.2 | CHE(H)4 | HUL(H)2 | NEW(A)3 | EVE(A)3 | TOT(H)3 |
-| 12 | Kelleher | GKP | BRE | 5.0 | OK | 5.2 | FUL(A)3 | NEW(H)3 | IPS(A)2 | COV(A)2 | CRY(H)2 |
-| 13 | E.Le Fée | MID | SUN | 5.6 | INJ 0% | 0.0 | NFO(H)3 | CRY(H)2 | EVE(A)3 | MUN(A)3 | HUL(H)2 |
-| 14 | Bogle | DEF | LEE | 4.9 | OK | 2.8 | LIV(A)4 | FUL(H)2 | AVL(A)3 | HUL(A)2 | EVE(H)3 |
-| 15 | Thomas | DEF | COV | 4.0 | OK | 3.2 | AVL(H)3 | BOU(A)4 | CHE(H)4 | BRE(H)3 | LIV(A)4 |
+| 1 | Kelleher | GKP | BRE | 5.0 | OK | 6.4 | NEW(H)3 | IPS(A)2 | COV(A)2 | CRY(H)2 | ARS(A)5 |
+| 2 | De Cuyper | DEF | BHA | 5.7 | OK | 3.2 | IPS(H)2 | FUL(A)2 | TOT(A)3 | MUN(H)2 | BOU(H)3 |
+| 3 | Thomas | DEF | COV | 3.9 | OK | 2.8 | BOU(A)3 | CHE(H)3 | BRE(H)3 | LIV(A)4 | IPS(A)2 |
+| 4 | Bogle | DEF | LEE | 4.9 | OK | 3.4 | FUL(H)2 | AVL(A)3 | HUL(A)3 | EVE(H)3 | MCI(H)4 |
+| 5 | Wirtz (C) | MID | LIV | 8.1 | OK | 7.2 | TOT(H)3 | HUL(A)3 | AVL(A)3 | COV(H)2 | SUN(A)3 |
+| 6 | Groß | MID | BHA | 6.3 | OK | 4.4 | IPS(H)2 | FUL(A)2 | TOT(A)3 | MUN(H)2 | BOU(H)3 |
+| 7 | Tavernier (V) | MID | BOU | 6.9 | OK | 4.6 | COV(H)2 | TOT(A)3 | CRY(A)2 | AVL(H)3 | BHA(A)4 |
+| 8 | Rogers | MID | CHE | 8.0 | OK | 4.4 | AVL(H)3 | COV(A)2 | IPS(A)2 | NEW(H)3 | CRY(A)2 |
+| 9 | Haaland | FWD | MCI | 15.8 | OK | 6.2 | HUL(H)3 | NEW(A)3 | EVE(A)3 | TOT(H)3 | LEE(A)4 |
+| 10 | Isak | FWD | LIV | 9.3 | OK | 2.6 | TOT(H)3 | HUL(A)3 | AVL(A)3 | COV(H)2 | SUN(A)3 |
+| 11 | Thiago | FWD | BRE | 7.7 | OK | 2.2 | NEW(H)3 | IPS(A)2 | COV(A)2 | CRY(H)2 | ARS(A)5 |
+| 12 | Rushworth | GKP | COV | 4.4 | OK | 2.4 | BOU(A)3 | CHE(H)3 | BRE(H)3 | LIV(A)4 | IPS(A)2 |
+| 13 | Barnes | MID | NEW | 6.5 | OK | 7.2 | BRE(A)4 | MCI(H)4 | NFO(H)2 | CHE(A)4 | MUN(A)3 |
+| 14 | Van Hecke | DEF | TOT | 5.3 | DOUBT 75% | 2.2 | LIV(A)4 | BOU(H)3 | BHA(H)4 | MCI(A)5 | FUL(A)2 |
+| 15 | Egan | DEF | HUL | 3.9 | OK | 3.0 | MCI(A)5 | LIV(H)4 | LEE(H)3 | SUN(A)3 | NFO(A)3 |
 
 ## Flags
 | Player | Status | News |
 |---|---|---|
-| E.Le Fée | INJ 0% | Knee injury - Unknown return date |
+| Van Hecke | DOUBT 75% | Illness - 75% chance of playing |
 
 ## Bench strength (ep_next = FPL expected points next GW)
-| Bench | Pos | ep_next | GW15 |
+| Bench | Pos | ep_next | GW16 |
 |---|---|---|---|
-| Kelleher | GKP | 5.2 | FUL(A)3 |
-| E.Le Fée | MID | 0.0 | NFO(H)3 |
-| Bogle | DEF | 2.8 | LIV(A)4 |
-| Thomas | DEF | 3.2 | AVL(H)3 |
+| Rushworth | GKP | 2.4 | BOU(A)3 |
+| Barnes | MID | 7.2 | BRE(A)4 |
+| Van Hecke | DEF | 2.2 | LIV(A)4 |
+| Egan | DEF | 3.0 | MCI(A)5 |
 
 | XI ep_next | Bench ep_next | Bench / XI |
 |---|---|---|
-| 41.5 | 11.2 | 0.27 |
+| 47.4 | 14.8 | 0.31 |
 
 ## Captain candidates (top 3 by ep_next among available outfield starters)
-| Player | ep_next | Form | Last GW pts | GW15 |
+| Player | ep_next | Form | Last GW pts | GW16 |
 |---|---|---|---|---|
-| Wirtz | 8.2 | 8.2 | 2 | LEE(H)3 |
-| Haaland | 6.2 | 6.2 | 6 | CHE(H)4 |
-| Tavernier (V) | 5.2 | 5.2 | 2 | ARS(A)5 |
+| Wirtz (C) | 7.2 | 7.2 | 3 | TOT(H)3 |
+| Haaland | 6.2 | 6.2 | 6 | HUL(H)3 |
+| Tavernier (V) | 4.6 | 4.6 | 2 | COV(H)2 |
 
 ## Chips
 | Chip | Half 1 (GW1-19) | Half 2 (GW20-38) |
@@ -65,10 +65,10 @@ is_double: false
 | Bench Boost | available | not yet |
 | Triple Captain | available | not yet |
 
-## H2H (GW15)
+## H2H (GW16)
 | League | My rank | My H2H pts | GW opponent | Opp rank | Opp H2H pts | Gap | Opp FPL total |
 |---|---|---|---|---|---|---|---|
-| Football banter | 5 | 20 | Change Name | 6 | 18 | 2 | 698 |
+| Football banter | 4 | 23 | Barco Polo | 1 | 31 | -8 | 816 |
 
 ## Overrides
 _none (state/overrides.md not present)_
